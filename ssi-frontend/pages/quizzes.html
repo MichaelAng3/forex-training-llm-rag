@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizzes • Forex Learning Assistant</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 8px;">
+          <path d="M9 11l3 3L22 4"/>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+        Forex Learning Assistant
+      </div>
+      <div class="top-actions">
+        <span id="userPill" class="badge">User</span>
+        <a href="./app.html" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="19" y1="12" x2="5" y2="12"/>
+            <polyline points="12 19 5 12 12 5"/>
+          </svg>
+          Dashboard
+        </a>
+        <button id="logoutBtn" class="btn btn-danger">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>
+          </svg>
+          Logout
+        </button>
+      </div>
+    </header>
+
+    <main class="app-body">
+      <div class="container stack-16">
+        <section class="card">
+          <div class="card-inner stack-16">
+            <div>
+              <h2>Quizzes</h2>
+              <p>Test your forex knowledge with adaptive quizzes and track your performance.</p>
+            </div>
+            <div class="btn-row">
+              <button id="refreshBtn" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 4 23 10 17 10"/>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                </svg>
+                Refresh
+              </button>
+              <button id="autoQuizBtn" class="btn btn-warning">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                </svg>
+                Generate Auto Quiz
+              </button>
+            </div>
+            <p id="msg" class="muted"></p>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-inner">
+            <div style="display: grid; grid-template-columns: 360px 1fr; gap: var(--space-6); min-height: 480px;">
+              <div>
+                <h3 style="margin-bottom: var(--space-4);">Your Quizzes</h3>
+                <div class="chat-list" id="quizList" style="height: calc(100% - 40px);"></div>
+              </div>
+              <div>
+                <h3 style="margin-bottom: var(--space-4);">Quiz Details</h3>
+                <div id="quizDetail" style="min-height: calc(100% - 40px); overflow: auto;"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/quizzes.js"></script>
+</body>
+</html>

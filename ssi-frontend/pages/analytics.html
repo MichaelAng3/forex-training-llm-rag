@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics • Forex Learning Assistant</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 8px;">
+          <line x1="18" y1="20" x2="18" y2="10"/>
+          <line x1="12" y1="20" x2="12" y2="4"/>
+          <line x1="6" y1="20" x2="6" y2="14"/>
+        </svg>
+        Forex Learning Assistant
+      </div>
+      <div class="top-actions">
+        <span id="userPill" class="badge">User</span>
+        <a href="./app.html" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="19" y1="12" x2="5" y2="12"/>
+            <polyline points="12 19 5 12 12 5"/>
+          </svg>
+          Dashboard
+        </a>
+        <button id="logoutBtn" class="btn btn-danger">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>
+          </svg>
+          Logout
+        </button>
+      </div>
+    </header>
+
+    <main class="app-body">
+      <div class="container stack-16">
+        <section class="card">
+          <div class="card-inner stack-16">
+            <div>
+              <h2>Learning Analytics</h2>
+              <p>Comprehensive insights into your forex learning progress and performance metrics.</p>
+            </div>
+            <div class="btn-row">
+              <button id="refreshBtn" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 4 23 10 17 10"/>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                </svg>
+                Refresh Analytics
+              </button>
+            </div>
+            <p id="msg" class="muted"></p>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-inner stack-12">
+            <div style="display: flex; align-items: center; gap: var(--space-3);">
+              <div style="width: 40px; height: 40px; background: var(--accent-blue-subtle); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <h3>Overview</h3>
+            </div>
+            <div id="overviewOut"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-inner stack-12">
+            <div style="display: flex; align-items: center; gap: var(--space-3);">
+              <div style="width: 40px; height: 40px; background: var(--success-subtle); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <h3>Progress Metrics</h3>
+            </div>
+            <div id="progressOut"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-inner stack-12">
+            <div style="display: flex; align-items: center; gap: var(--space-3);">
+              <div style="width: 40px; height: 40px; background: var(--warning-subtle); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--warning)" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <h3>Flashcard Statistics</h3>
+            </div>
+            <div id="flashstatsOut"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/analytics.js"></script>
+</body>
+</html>
